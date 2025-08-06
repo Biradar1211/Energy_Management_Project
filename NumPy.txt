@@ -1,0 +1,5 @@
+NumPy:
+
+
+NumPy is 50 times faster than list so for numerical operations we use numpy
+It provides support for large, multi-dimensional arrays and matrices, along with a collection of mathematical functions to operate on them efficiently.
